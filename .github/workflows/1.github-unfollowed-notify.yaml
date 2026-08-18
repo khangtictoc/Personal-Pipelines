@@ -1,4 +1,4 @@
-name: "[00] Github - Unfollowed Notifier"
+name: "[01] Github - Unfollowed Notifier"
 
 on:
   # push:
